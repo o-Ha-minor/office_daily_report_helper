@@ -1,0 +1,22 @@
+{
+    "reports": {
+      "date_row_report": {
+        "file_path": "C:/path/to/date_row_report.xlsx",
+        "sheet_name": "Sheet1",
+        "date_column": "A",
+        "column_map": {
+          "daily_count_a": "B",
+          "daily_count_b": "C",
+          "daily_count_c": "D"
+        }
+      },
+      "label_report_a": {
+        "file_path": "C:/path/to/label_report_a.xlsx",
+        "sheet_name": "Sheet1"
+      },
+      "label_report_b": {
+        "file_path": "C:/path/to/label_report_b.xlsx",
+        "sheet_name": "Sheet1"
+      }
+    }
+  }
